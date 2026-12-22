@@ -48,7 +48,7 @@ class Settings(BaseSettings):
 
     # Cloud APIs
     openai_api_key: Optional[str] = None
-    openai_model: str = "gpt-5.6"
+    openai_model: str = "deepseek-chat"
     # Point the OpenAI path at any provider speaking the same chat-completions
     # API — Groq, OpenRouter, DeepSeek, Gemini's compatibility layer — by giving
     # its /v1 endpoint here. None means OpenAI itself. The `openai` SDK also
