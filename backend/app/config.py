@@ -37,7 +37,7 @@ class Settings(BaseSettings):
     # LLM
     # "auto" uses the first provider that is actually configured: Claude, then
     # OpenAI, then a local OpenAI-compatible server. Name one to pin it.
-    llm_mode: str = "auto"  # auto, claude, openai, local, or none
+    llm_mode: str = "openai"  # auto, claude, openai, local, or none
     local_model_path: str = "./models/phi-2.gguf"  # unused; the local path talks HTTP
     local_model_context_size: int = 2048
     local_model_max_tokens: int = 512
